@@ -1,0 +1,176 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkSky.Inc</title>
+    <link rel="stylesheet" href="/CSS/categories.css">
+</head>
+<body>
+    
+        <nav>
+            <img src="/Images/Logo2.png" alt="">
+            <div class="hamburger" id="hamburger">&#9776;</div>
+            <ul id="navMenu">
+                <li><a href="/Html/index.html">Home</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="/Html/Contacts.html">Contact</a></li>
+                <li><a href="/Html/login.html">Login</a></li>
+                
+            </ul>
+            <div class="smth">
+                <li><a href="/Html/signUp.html">SignUp</a></li>
+                <!-- <a href="">SignUp</a> -->
+                <button><a href="">Post a Job</a></button>
+            </div>
+        </nav>
+        <div class="hero">
+            <div class="category-content">
+                <div>
+                <h1>Let Your Career <b style="color: rgb(17, 255, 204);">Start Here</b> With Us !!</h1><br>
+                <p>Your career starts with the right direction. Explore categories, save your favorites, and get ready to grow. By
+                    finding the right field for your skills, having the opportunity of saving them easily, smoothly and stress-free 
+                </p>
+            </div>
+            <div class="category-right">
+                <p>Did you know? Our platform connects over <b style="color: rgb(21, 197, 159);">10,000</b> job seekers with <b style="color: rgb(21, 197, 159);">500+</b> companies every single month. Whether 
+                    you’re a fresher or a pro, there’s always an <b style="color: rgb(21, 197, 159);">opportunity</b> waiting for you. !</p>
+            </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <h2 style="margin-bottom: 30px;">Jobs Available <b style="color: rgb(21, 197, 159);">Just For You</b> At the moment <b style="color: rgb(21, 197, 159);">!!</b></h2>
+            
+        </div>
+        <div class="tech-cover">
+            <h3><b style="color: rgb(21, 197, 159);">Tech Jobs</b> Knocking at your door</h3>
+        <div class="cards">
+            <div class="jobcards" id="Card1">
+                <h4>Front End development</h4>
+                <p>Get into the reigning tech business today !!</p>
+                <p id="moretext" style="display: none;">
+                    Requirements: HTML, CSS, Javascript, Git.io<br>
+                    Days: Weekends<br>
+                    Pay:30,000-60,000
+                </p>
+                <button id="togglebutton" onclick="toggleText()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('Front End Development')">⭐</button><br>
+                <p id="countdown" class="counter"></p>
+            </div>
+            <div class="jobcards" id="Card2">
+                <h4>Software development</h4>
+                <p>Build, Innovate and design softwares to change our world !!</p>
+                <p id="moretext1" style="display: none;">
+                    Requirements: C++, C#, Java<br>
+                    Days: Sat-Sun<br>
+                    Pay: 100,000
+                </p>
+                <button id="togglebutton1" onclick="toggleText1()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('Software Development')">⭐</button>
+                <p id="countdown1" class="counter"></p>
+            </div>
+            <div class="jobcards" id="Card3">
+                <h4>Product Designing</h4>
+                <p>Unleash your Potential by designing your own world !!</p>
+                <p id="moretext2" style="display: none;">
+                    Requirements: Canva, Adobe, Git, Figma<br>
+                    WorkDays: Mon-Fri<br>
+                    Pay: 40,000-60,000
+                </p>
+                <button id="togglebutton2" onclick="toggleText2()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('Product Designing')">⭐</button>
+                <p id="countdown2" class="counter"></p>
+            </div>
+            <div class="jobcards" id="Card4">
+                <h4>BackEnd Development</h4>
+                <p>Actions Behind the Scenes Lies Great Power !!</p>
+                <p id="moretext3" style="display: none;">
+                    Requirements: Python, Django, Ruby, C<br>
+                    WorkDays: Everyday<br>
+                    Pay: 70,000-100,000
+                </p>
+                <button id="togglebutton3" onclick="toggleText3()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('BackEnd Development')">⭐</button>
+                <p id="countdown3" class="counter"></p>
+            </div>
+            <div class="jobcards" id="Card5">
+                <h4>UI/UX Designing</h4>
+                <p>Art comes in different forms even in the Digital world !!
+                    
+                </p>
+                <p id="moretext4" style="display: none;">
+                    Requirements: ....<br>
+                    WorkDays: Mon-Fri<br>
+                    Pay: 50,000-70,000
+                </p>
+                <button id="togglebutton4" onclick="toggleText4()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('UI/UX Designing')">⭐</button>
+                <p id="countdown4" class="counter"></p>
+            </div>
+
+            <div class="jobcards" id="Card6">
+                <h4>Data Analysis</h4>
+                <p>Something that every sector needs !!</p>
+                <p id="moretext5" style="display: none;">
+                    Requirements: MS-Access, MySQL<br>
+                    WorkDays: Mon-Fri<br>
+                    Pay: 60,000-80,000
+                </p>
+                <button id="togglebutton5" onclick="toggleText5()">Read More</button>
+                <button onclick="Apply()">Apply Now</button>
+                <button id="savebutton" onclick="saveCategory('Data Analysis')">⭐</button>
+                <p id="countdown5" class="counter"></p>
+            </div>
+        </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px;"><h2>Your <b style="color: rgb(21, 197, 159);">Saved Job</b> Applications</h2></div>
+        <div class="savediv" id="savedCategories">
+            
+        </div>
+        <button id="scrollUpBtn" onclick="scrollToTop()">↑</button>
+  <!-- <header>
+    <input type="text" id="search" placeholder="Search jobs..." />
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Category</h3>
+      <label><input type="checkbox" value="Front End" /> Front End</label>
+      <label><input type="checkbox" value="Software" /> Software</label>
+      <label><input type="checkbox" value="Product" /> Product</label>
+      <label><input type="checkbox" value="Back End" /> Back End</label>
+      <label><input type="checkbox" value="UI/UX" /> UI/UX</label>
+      <label><input type="checkbox" value="Data Analyst" /> Data Analyst</label>
+
+      <h3>Location</h3>
+      <label><input type="checkbox" value="New York" /> New York</label>
+      <label><input type="checkbox" value="San Francisco" /> San Francisco</label>
+      <label><input type="checkbox" value="Los Angeles" /> Los Angeles</label>
+      <label><input type="checkbox" value="Chicago" /> Chicago</label>
+
+      <h3>Salary Range</h3>
+      <label><input type="checkbox" value="40-60" /> $40k–$60k</label>
+      <label><input type="checkbox" value="60-80" /> $60k–$80k</label>
+      <label><input type="checkbox" value="80-100" /> $80k–$100k</label>
+    </aside>
+
+    <main class="job-listings" id="job-listings">
+      Job cards will be injected here -->
+    <!-- </main>
+  </div> --> 
+
+
+
+
+
+    <script src="https://kit.fontawesome.com/9488975475.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script src="/Javascript/categories.js"></script>
+</html>

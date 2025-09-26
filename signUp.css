@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+.libertinus-sans-regular {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.libertinus-sans-bold {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.libertinus-sans-regular-italic {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+body {
+    background-color: #eeeded;
+    font-size: 17px;
+    overflow: hidden;
+}
+.bg-img {
+    background-image: linear-gradient(365deg, rgba(0, 0, 0, 0.856), rgba(184, 184, 184, 0.418)), url(/Images/3395620.jpg);
+    width: auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    align-items: center;
+}
+nav {
+    margin-top: 0;
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-right: 20px;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    margin-bottom: 20px;
+    background: transparent;
+    backdrop-filter: blur(2px);
+}
+    
+nav li {
+    justify-content: center;
+    list-style: none;
+    display: inline;
+    margin-left: 20px;
+}
+nav li a {
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+    margin-top: 30px;
+    transition: color 0.3s ease-in-out;
+}
+nav img {
+    justify-content: left;
+}
+nav li:last-child {
+    margin-right: 20px;
+    float: right;
+}
+nav div a {
+    text-decoration: none;
+    color: #000;
+    margin-right: 0px;
+    
+}
+nav div button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 13px;
+    background-color: rgb(51, 98, 226);
+    
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+nav div button a {
+    text-align: center;
+    color: #fff;
+}
+nav li a:hover {
+    color: rgb(16, 190, 153);
+}
+input::placeholder {
+    color: #fff;
+}
+.form-mid {
+    margin-left: 34%;
+    margin-right: 20%;
+    border: 0.2px solid;
+    width: 430px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding-top: 100px;
+    padding-bottom: 10px;
+    text-align: center;
+    border-radius: 10px;
+    color: #ffffff;
+    background: transparent;
+    backdrop-filter: blur(30px);
+    height: 100%;
+}
+input {
+    margin-bottom: 2rem;
+    width: 90%;
+    border: none;
+    border-radius: 2px;
+    border-bottom: 0.5px #ffffff solid;
+    padding-top: 20px;
+    margin-top: 20px;
+    font-size: 15px;
+    background: transparent;
+    color: #fff;
+}
+input:active {
+    border: none;
+    border-radius: 2px;
+    border-bottom: 0.5px #2e2d2d solid;
+}
+input:focus {
+    outline: none;
+    background: transparent;
+}
+input::after {
+    border: none;
+    border-radius: 2px;
+    border-bottom: 0.5px #2e2d2d solid;
+}
+.sign-upbttn {
+    padding-left: 140px;
+    padding-right: 140px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    border-radius: 6px;
+    border: 0.5px solid;
+    background-color: rgb(0, 26, 255);
+    color: #fff;
+    border: none;
+}
+.sign-upbttn a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.alt-sign {
+    display: flex;
+    margin-left: 0px;
+    margin-top: 16px;
+}
+.alt-sign div {
+    margin-left: 45px;
+    border: 1px solid;
+    border-radius: 4px;
+    padding: 5px;
+    border-color: rgb(0, 110, 255);
+}
+.signinblah {
+    margin-left: 42%;
+}
+.Copyright {
+    margin-left: 39%;
+}
+#scrollUpBtn {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 100;
+  background: linear-gradient(to bottom right, rgb(17, 17, 61), rgb(0, 217, 255));
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.3s ease, background 0.2s ease;
+  opacity: 0;
+}
+#scrollUpBtn.show {
+  display: block;
+  opacity: 1;
+}
+
+#scrollUpBtn:hover {
+  background: linear-gradient(to bottom right, rgb(17, 17, 61), rgb(0, 217, 255));
+}
+
+@media screen and (max-width:767px) {
+    ul {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    height: 280px;
+    width: 190px;
+    background: rgb(0, 0, 0);
+    opacity: 0.7;
+    border-radius: 10px;
+    backdrop-filter: blur(40px);
+    flex-direction: column;
+    /* color: #000; */
+    padding: 50px;
+    transition: left 0.4s ease;
+    }
+  ul li a {
+    padding: 0 0;
+    display: block;
+    font-size: 18px;
+    color: #ffffff;
+  }
+  .smth {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+
+  ul.show {
+    left: 0;
+  }
+  .form-mid {
+    margin-left: 30px;
+  }
+}

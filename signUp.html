@@ -1,0 +1,65 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DarkSky.Inc</title>
+    <link rel="stylesheet" href="/CSS/signUp.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+        <nav>
+            <img src="/Images/Logo2.png" alt="">
+            <div class="hamburger" id="hamburger">&#9776;</div>
+            <ul id="navMenu">
+                <li><a href="/Html/index.html">Home</a></li>
+                <li><a href="/Html/categories.html">Categories</a></li>
+                <li><a href="/Html/Contacts.html">Contact</a></li> 
+                <li><a href="/Html/login.html">Login</a></li>
+                
+            </ul>
+            <div class="smth">
+                <li><a href="#">SignUp</a></li>
+                <!-- <a href="">SignUp</a> -->
+                <button><a href="">Post a Job</a></button>
+            </div>
+        </nav>
+        <div class="bg-img">
+    <div class="form-mid">
+        <div class="inner-opt">
+            <h2>Sign Up</h2>
+            <p style="font-size: 14px; padding-top: 5px;">sign Up to continue</p>
+        <form id="form" onsubmit="return ValidateForm()">
+            <p id="errorMessage"></p>
+            <input type="text" name="Fname" placeholder="Name" id="fname">
+            <br>
+            <input type="email" name="Email" placeholder="Email" id="email">
+            <br>
+            <input type="text" name="password" placeholder="Password" id="password">
+            <br>
+            <button class="sign-upbttn" type="submit"><a href="">Login</a></button>
+        </form>
+        <hr style="margin-top: 40px; margin-left: 10%; margin-right: 10%;">
+        <!-- <p style="padding-top: 30px; font-size: 15px;">Access Quickly</p> -->
+        <!-- <div class="alt-sign">
+            <div>
+                <p><i class="fa-brands fa-google" style="color: #000000;"></i> Google</p>
+            </div>
+            <div>
+                <p><i class="fa-brands fa-square-facebook" style="color: #000000;"></i> Facebook</p>
+            </div>
+            <div>
+                <p><i class="fa-brands fa-linkedin" style="color: #000000;"></i> Linkedin</p>
+            </div>
+        </div> -->
+        </div>
+        <p style="font-size: 14px; margin-top: 120px; margin-bottom: 60px;" class="signinblah">Already have an account ? <a href="/Html/login.html">Login</a></p>
+
+    </div>
+    
+    </div>
+    <script src="/Javascript/formvalidation.js"></script>
+</body>
+</html>

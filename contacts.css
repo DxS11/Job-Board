@@ -1,0 +1,275 @@
+/*****************Nav Bar*************************/
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    
+}
+.libertinus-sans-regular {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.libertinus-sans-bold {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.libertinus-sans-regular-italic {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+body {
+    background-color: #eeeded;
+    font-size: 17px;
+    overflow-x: hidden;
+}
+/* .content {
+    background-color: #eeeded;
+    border-radius: 20px;
+    border: none;
+    margin: 3%;
+    color: #1d1c1c;
+    padding-bottom: 40px;
+    opacity: 0.9;
+} */
+nav {
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-right: 20px;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    margin-bottom: 20px;
+    background: transparent;
+    backdrop-filter: blur(15px);
+}
+nav li {
+    justify-content: center;
+    list-style: none;
+    display: inline;
+    margin-left: 20px;
+}
+nav li a {
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+    margin-top: 30px;
+    transition: color 0.3s ease-in-out;
+}
+
+nav li:last-child {
+    margin-right: 20px;
+    float: right;
+}
+nav div a {
+    text-decoration: none;
+    color: #000;
+    margin-right: 0px;
+    
+}
+nav div button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 13px;
+    background-color: rgb(51, 98, 226);
+    
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+nav div button a {
+    text-align: center;
+    color: #fff;
+}
+nav li a:hover {
+    color: rgb(16, 190, 153);;
+}
+.contactdiv {
+    padding-top: 9%;
+}
+
+.input-fields {
+    display: block;
+}
+
+.input-fields input:focus {
+    outline: none;
+}
+.talkButton button {
+    width: 50%;
+    margin-top: 20px;
+    padding: 20px;
+    color: #fff;
+    background-color: rgb(0, 68, 255);
+    border: none;
+    border-radius: 4px;
+}
+
+
+textarea:focus {
+    outline: none;
+}
+/* section {
+    display: flex;
+    margin-left: 10%;
+    gap:10rem;
+    margin-bottom: 50px;
+} */
+.bg-img {
+    background-image: linear-gradient(365deg, rgba(0, 0, 0, 0.856), rgba(184, 184, 184, 0.418)), url(/Images/top-view-blue-monday-concept-composition-with-telephone.jpg);
+    width: auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    color: #fff;
+}
+footer {
+    color: #2b2b2b;
+    padding-top: 13px;
+    border-radius: 10px;
+    bottom: 0;
+    /* padding-bottom: 60px; */
+}
+.footer-topsec {
+    display: flex;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #4d4b4b;
+    border-radius: 4px;
+}
+.footer-left {
+    text-align: left;
+    width: 20rem;
+    margin-right: 100px;
+}
+.footer-left h4 {
+    font-size: 14px;
+}
+.Logo-footer {
+    font-size: 23px;
+    color: #000000;
+}
+.ft-nav  {
+    width: 20%;
+    margin: auto;
+}
+.ftl1, .ftl2, .ftl3, .ftl4 {
+    margin-left: 9%;
+    font-size: 14px;
+}
+
+
+
+section {
+    display: flex;
+    justify-content: space-around;
+}
+form {        
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+textarea {
+    height: 150px;    
+    padding: 20px;
+    background: transparent;
+    border: 1px #ffffff solid;
+    border-radius: 4px;
+    resize: none;
+}
+textarea::placeholder {
+    color: #fff;
+}
+input {
+    padding: 20px 18px;
+    background: transparent;
+    text-align: left;
+    border: 1px solid #ffffff;
+    /* border-bottom: 1px solid #000; */
+    border-radius: 4px;
+    color: #fff8f8;
+}
+input::placeholder {
+    color: #fff;
+}
+button {
+    padding: 20px;
+    border-radius: 9px;
+    background-color: rgb(17, 255, 204);
+    color: #000000;
+    border: none;
+    cursor: pointer;
+}
+.hello {
+    padding-top: 100px;
+    margin: 0 0 10px 7rem;
+}
+.getintouch {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.getintouch ul {
+    list-style: none;
+}
+.getintouch ul li {
+    padding: 5px;
+}
+.getintouch ul li a{
+    color: #fff;
+    transition: color 0.3s ease-in;
+}
+.getintouch ul li a:hover {
+    color: rgb(16, 190, 153);
+}
+/* @media screen and (max-width: 767px) {
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    nav ul .Logo {
+        padding-right: 0;
+        margin-right: 230px;
+    }
+    nav li a{
+        display: none;
+    }
+    .input-fields {
+        display: block;
+        width: 100%;
+        gap: 0;
+    }
+    .input-fields input {
+        width: 100%;
+    }
+    section {
+        display: block;
+    }
+    footer {
+        display: block;
+    }
+    .footer-topsec {
+        display: grid;
+    }
+    .footer-left {
+        margin-bottom: 30px;
+    }
+    .ftl1, .ftl2, .ftl3, .ftl4 {
+        margin-bottom: 20px;
+        justify-content: center;
+    }
+} */

@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+.libertinus-sans-regular {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.libertinus-sans-bold {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.libertinus-sans-regular-italic {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+body {
+    background-color: #eeeded;
+    font-size: 17px;
+    overflow-x: hidden;
+}
+/* .content {
+    background-color: #eeeded;
+    border-radius: 20px;
+    border: none;
+    margin: 3%;
+    color: #1d1c1c;
+    padding-bottom: 40px;
+    opacity: 0.9;
+} */
+nav {
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    margin-right: 20px;
+    align-items: center;
+    position: fixed;
+    z-index: 1;
+    margin-bottom: 20px;
+    background: transparent;
+    backdrop-filter: blur(15px);
+}
+nav li {
+    justify-content: center;
+    list-style: none;
+    display: inline;
+    margin-left: 20px;
+}
+nav li a {
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+    margin-top: 30px;
+    transition: color 0.3s ease-in-out;
+}
+
+nav li:last-child {
+    margin-right: 20px;
+    float: right;
+}
+nav div a {
+    text-decoration: none;
+    color: #000;
+    margin-right: 0px;
+    
+}
+nav div button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 13px;
+    background-color: rgb(51, 98, 226);
+    
+}
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+nav div button a {
+    text-align: center;
+    color: #fff;
+}
+nav li a:hover {
+    color: rgb(16, 190, 153);
+}
+.top {
+    margin-top: 0;
+    background-image: linear-gradient(365deg, rgba(0, 0, 0, 0.856), rgba(184, 184, 184, 0.418)), url(/Images/Hero.jpg);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    padding-bottom: 40px;
+    height: 100%;
+}
+header {
+    padding: 17% 30% 3% 30%;
+    text-align: center;
+    color: #fdfdfd;
+}
+.form-section {
+    justify-content: center;
+    margin: 0px 10%;
+    padding-left: 17%;
+}
+.form-section input {
+    padding: 10px 35px;
+    margin-left: 10px;
+    border: 1px solid #aaa6a6;
+    border-radius: 6px;
+}
+.form-section button {
+    padding: 10px 30px;
+    margin-left: 10px;
+    border-radius: 6px;
+    background-color: rgb(51, 98, 226);
+    
+    border: none;
+}
+.form-section button a {
+  text-decoration: none;
+    color: #fff;
+}
+.form-section input:focus {
+    outline: none;
+}
+.job-section {
+    display: flex;
+    gap: 10%;
+    margin: 30px;
+    margin-left: 7%;
+    padding-bottom: 50px;
+}
+.job-ctgry {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+}
+
+li {
+    list-style: none;
+}
+.Motive-top {
+    display: flex;
+    gap: 2%;
+    margin-left: 5%;
+    margin-top: 30px;
+    width: 90%;
+}
+.motive {
+    margin-top: 100px;
+    word-wrap: break-word;
+    text-align: left;
+    width: 70%;
+}
+.find-work{
+    padding: 10px 30px;
+    border: 1px solid rgb(61, 61, 211);
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 13px;
+}
+.find-work:hover {
+    background-color: rgb(61, 61, 211);
+}
+.find-work a {
+    text-decoration: none;
+    color: #181717;
+    transition: color 0.3s ease-in-out;
+}
+.find-work a:hover {
+    color: #fff;
+}
+.job-ctgry button a {
+    text-decoration: none;
+    color: #292828;
+    margin: 10px 30px;
+    font-size: 15.2px;
+    transition: color 0.5s ease-in-out;
+}
+.job-ctgry button a:hover {
+    color: #fff;
+}
+.job-ctgry button {
+    padding: 17px 42px;
+    border-radius: 15px;
+    border: 1px solid rgb(61, 61, 211);
+    transition: background-color 0.5s ease-in-out;
+    
+}
+.job-ctgry button:hover {
+    background-color: rgb(61, 61, 211);
+}
+.scrollArea {
+    overflow-y: auto;
+    padding: 10px;
+    max-height: 240px;
+    border: 1px solid rgb(61, 61, 211);
+    border-radius: 15px;
+    margin-top: 22px;
+}
+.featured a {
+    display: block;
+    margin-bottom: 2px;
+}
+
+.featured a button {
+    padding: 20px 55px;
+    width: 100%;
+    border-radius: 15px;
+    align-items: end;
+    text-align: left;
+    border: 1px solid rgb(61, 61, 211);
+    font-size: 14px;
+    transition: background-color 0.6s ease-in-out;
+    transition: color 0.6 ease-in-out;
+}
+.featured a button:hover {
+    background-color: rgb(61, 61, 211);
+    color: #fff;
+}
+.slideshow-container {
+  max-width: 100%;
+  position: relative;
+  margin: auto;
+  min-height: 50px;
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 21px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .3} 
+  to {opacity: 1}
+}
+.reviewshead {
+    background-image: linear-gradient(360deg, rgba(0, 0, 0, 0.822), #eeeded8c);
+    margin-top: 20px;
+    padding-top: 5%;
+    padding-bottom: 30px;
+}
+.reviews {
+    display: flex;
+    grid-template-columns: repeat(3, 1fr);
+    padding-bottom: 40px;
+    gap: 50px;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 4%;
+    text-align: center;
+    overflow: hidden;
+    /* max-width: 1200px; */
+    position: relative;
+    align-items: center;
+}
+.review-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+.reviews div {
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 20px;
+    height: 430px;
+    width: 300px;
+    padding: 30px 30px;
+    background-color: #b4b4b4;
+    color: #363636;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+    
+    transform: scale(0.8);
+}
+.reviews div.active {
+  /* opacity: 1; */
+  transform: scale(1);
+}
+.reviews img {
+
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+/* .Subscribe {
+    background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.822), #179094);
+    height: 300px;
+    align-items: center;
+    padding-top: 50px;
+}
+.innersub {
+    text-align: center;
+    width: 70%;
+    margin-left: 16%;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+    padding-top: 50px;
+    padding-bottom: 50px;
+} */
+ footer {
+    background-color: #eeeded;
+    color: #2e2e2e;
+    padding-top: 90px;
+    border-radius: 10px;
+    padding-bottom: 40px;
+}
+.footer-topsec {
+    display: flex;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding-bottom: 70px;
+    border-bottom: 1px solid #4d4b4b;
+    border-top: 1px solid #4d4b4b;
+    border-radius: 4px;
+    padding-top: 70px;
+}
+.footer-left {
+    text-align: left;
+    width: 20rem;
+    margin-right: 100px;
+}
+.footer-left h4 {
+    font-size: 14px;
+}
+.Logo-footer {
+    font-size: 23px;
+    color: #303030;
+}
+.ft-nav  {
+    width: 20%;
+    margin: auto;
+}
+.ftl1, .ftl2, .ftl3, .ftl4 {
+    margin-left: 9%;
+    font-size: 14px;
+}
+#scrollUpBtn {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 100;
+  background: linear-gradient(to bottom right, rgb(17, 17, 61), rgb(0, 217, 255));
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: opacity 0.3s ease, background 0.2s ease;
+  opacity: 0;
+}
+#scrollUpBtn.show {
+  display: block;
+  opacity: 1;
+}
+
+#scrollUpBtn:hover {
+  background: linear-gradient(to bottom right, rgb(17, 17, 61), rgb(0, 217, 255));
+}
+
+
+
+
+
+@media screen and (max-width: 767px) {
+    ul {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    height: 280px;
+    width: 190px;
+    background: rgb(0, 0, 0);
+    opacity: 0.7;
+    border-radius: 10px;
+    backdrop-filter: blur(40px);
+    flex-direction: column;
+    /* color: #000; */
+    padding: 50px;
+    transition: left 0.4s ease;
+    }
+  ul li a {
+    padding: 0 0;
+    display: block;
+    font-size: 18px;
+    color: #ffffff;
+  }
+  .smth {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+
+  ul.show {
+    left: 0;
+  }
+  header {
+    padding: 0;
+    padding-top: 70px;
+  }
+  .top {
+    background-size: cover;
+    height: 100%;
+    padding-top: 23%;
+    align-items: center;
+    font-size: 20px;
+  }
+  .top form {
+    margin-top: 20px;
+  }
+  .top form input {
+    margin-bottom: 10px;
+  }
+  .Motive-top {
+    display: block;
+    margin-left: 6rem;
+  }
+  .motive {
+    margin-top: 10px;
+  }
+  .job-section {
+    display: block;
+    margin-left: 15px;
+    text-align: center;
+    align-items: center;
+  }
+  .featured {
+    margin-top: 20px;
+  }
+  .job-ctgry button a {
+    text-align: center;
+    font-size: 13px;
+    align-items: center;
+  }
+}
